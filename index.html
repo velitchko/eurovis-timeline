@@ -561,6 +561,17 @@
       .status strong {
         color: var(--ink);
       }
+      .education-note {
+        margin: 10px 0 0;
+        color: var(--muted);
+        font-size: 0.78rem;
+        line-height: 1.4;
+      }
+      .education-note a {
+        color: var(--blue);
+        font-weight: 700;
+        text-underline-offset: 3px;
+      }
       footer {
         padding: 0 0 34px;
         color: var(--muted);
@@ -785,8 +796,6 @@
             Panels &amp; Tutorials</button
           ><button class="filter" type="button" data-filter="workshops">
             Workshops</button
-          ><button class="filter" type="button" data-filter="education">
-            Education Papers</button
           ><button class="filter" type="button" data-filter="posters">
             Posters &amp; Demos
           </button>
@@ -1028,46 +1037,6 @@
                   data-date="2 Nov 2026 · 23:59 AoE"
                   data-status="Published EuroVis 2027 date"
                   data-url="https://eurovis27.github.io/web/submissions/workshops/"
-                ></button>
-              </div>
-            </div>
-            <div class="lane" data-track="education" data-first-submission="2026-01-12" style="--track: #9b0056">
-              <div class="lane-label">
-                Education Papers<small>Reference · 2026</small>
-              </div>
-              <div class="plot">
-                <button
-                  class="event"
-                  style="--at: 24"
-                  data-short="Submit"
-                  data-mobile="Submission · 12 Jan 2026"
-                  data-track="Education Papers"
-                  data-name="Submission"
-                  data-date="12 Jan 2026"
-                  data-status="EuroVis 2026 reference"
-                  data-url="https://eurovis27.github.io/web/"
-                ></button
-                ><button
-                  class="event is-low"
-                  style="--at: 38.2"
-                  data-short="Notify"
-                  data-mobile="Notification · 5 Mar 2026"
-                  data-track="Education Papers"
-                  data-name="Notification"
-                  data-date="5 Mar 2026"
-                  data-status="EuroVis 2026 reference"
-                  data-url="https://eurovis27.github.io/web/"
-                ></button
-                ><button
-                  class="event"
-                  style="--at: 46.6"
-                  data-short="Camera-ready"
-                  data-mobile="Camera-ready · 6 Apr 2026"
-                  data-track="Education Papers"
-                  data-name="Camera-ready"
-                  data-date="6 Apr 2026"
-                  data-status="EuroVis 2026 reference"
-                  data-url="https://eurovis27.github.io/web/"
                 ></button>
               </div>
             </div>
@@ -1327,32 +1296,6 @@
                 >Read the official Workshops call</a
               >
             </article>
-            <article class="reference-card" data-track="education" data-first-submission="2026-01-12">
-              <header>
-                <div>
-                  <h3>Education Papers</h3>
-                  <p>Not currently announced or expected for EuroVis 2027 · 2026 reference</p>
-                </div>
-                <span class="chip reference">Reference · 2026</span>
-              </header>
-              <ul>
-                <li>
-                  Submission <time datetime="2026-01-12">12 Jan 2026</time>
-                </li>
-                <li>
-                  Notification <time datetime="2026-03-05">5 Mar 2026</time>
-                </li>
-                <li>
-                  Camera-ready <time datetime="2026-04-06">6 Apr 2026</time>
-                </li>
-              </ul>
-              <a
-                href="https://eurovis27.github.io/web/"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Check official EuroVis 2027 calls</a
-              >
-            </article>
             <article class="reference-card" data-track="posters" data-first-submission="2027-03-26">
               <header>
                 <div>
@@ -1392,6 +1335,10 @@
         <strong>About the dates.</strong> Full Papers, Short Papers, STARs, Workshops, and Posters &amp; Demos are published EuroVis 2027
         dates. Other lanes are a <strong>2027 planning projection</strong> of
         EuroVis 2026 reference milestones. Confirm pending calls on the official EuroVis 2027 website.
+      </p>
+      <p class="education-note">
+        Education Papers is not expected for EuroVis 2027. Confirm calls on the
+        <a href="https://eurovis27.github.io/web/" target="_blank" rel="noopener noreferrer">official EuroVis 2027 website</a>.
       </p>
     </main>
     <footer class="shell">
